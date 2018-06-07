@@ -8,9 +8,20 @@ A screw is a mechanism that converts rotational motion to linear motion, and a t
 
  > Animation showing the operation of a screw. As the screw shaft rotates, the nut moves linearly along the shaft. This is a type called a lead screw.
 
+### Distance moved [3]
+![ linear distance {\displaystyle d\,} d\,](https://wikimedia.org/api/rest_v1/media/math/render/svg/2161732aa49d78d7006ddd0b2a6ae2fc0eace5c5)
+
+where ![l](https://wikimedia.org/api/rest_v1/media/math/render/svg/db8b3f411aa6977b35e33fffcd39d6713bf4e46b) is the lead of the screw.
+
+The distance ratio of a simple machine is defined as the ratio of the distance the applied force moves to the distance the load moves. For a screw it is the ratio of the circular distance din a point on the edge of the shaft moves to the linear distance dout the shaft moves. If r is the radius of the shaft, in one turn a point on the screw's rim moves a distance of 2πr, while its shaft moves linearly by the lead distance l. So the distance ratio is
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/547eba85bff87e2f16da4e3989db3fcfac3ae223)
+
 
 **reference:**
 
 [1] Young, James F. (2000). "Basic Mechanics". ELEC 201: Introduction to Engineering Design. Electrical and Computer Engineering Dept., Rice Univ. Retrieved 2011-03-29.
 
 [2] En.wikipedia.org. (2018). GearBoxRotLinScrew.gif. [online] Available at: https://en.wikipedia.org/wiki/File:GearBoxRotLinScrew.gif [Accessed 7 Jun. 2018].
+
+[3] En.wikipedia.org. (2018). Screw (simple machine). [online] Available at: https://en.wikipedia.org/wiki/Screw_(simple_machine) [Accessed 7 Jun. 2018].
