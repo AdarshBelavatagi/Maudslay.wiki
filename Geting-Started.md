@@ -22,6 +22,16 @@ The distance ratio of a simple machine is defined as the ratio of the distance t
 ### screw mechanism
 ![ezgif-4-0efa73f0d8](https://user-images.githubusercontent.com/16568687/41097381-57b15474-6a75-11e8-9e95-83a84ae7c42d.gif)
 
+## License
+
+### Copyright ©  Adarsh Belavatagi,Manikanta Pujar,CEER at KLEtech2018.
+This documentation describes Open Hardware and is licensed under the CERN OHL v. 1.2.
+You may redistribute and modify this documentation under the terms of the CERN OHL v.1.2. (http://ohwr.org/cernohl). This documentation is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN OHL v.1.2 for applicable conditions
+
+**The full text of the license is available in LICENSE.txt**
+
+**You can read more about how the CERN OHL license applies to this project on the CERN website.**
+
 
 
 **reference:**
