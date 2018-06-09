@@ -17,6 +17,12 @@ The distance ratio of a simple machine is defined as the ratio of the distance t
 
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/547eba85bff87e2f16da4e3989db3fcfac3ae223)
 
+## Activity Developed
+
+### screw mechanism
+![ezgif-4-0efa73f0d8](https://user-images.githubusercontent.com/16568687/41097381-57b15474-6a75-11e8-9e95-83a84ae7c42d.gif)
+
+
 
 **reference:**
 
