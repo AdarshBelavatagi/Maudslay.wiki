@@ -4,7 +4,7 @@ A screw is a mechanism that converts rotational motion to linear motion, and a t
 
 ![GearBoxRotLinScrew.gif ](https://upload.wikimedia.org/wikipedia/commons/7/7f/GearBoxRotLinScrew.gif)
 
-[1] GearBoxRotLinScrew.gif
+[2] GearBoxRotLinScrew.gif
 
  > Animation showing the operation of a screw. As the screw shaft rotates, the nut moves linearly along the shaft. This is a type called a lead screw.
 
